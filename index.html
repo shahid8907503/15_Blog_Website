@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevBlog | Tech & Coding</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Dev<span>Blog</span></div>
+        <div class="search-box">
+            <i class="fas fa-search"></i>
+            <input type="text" id="search-input" placeholder="Search articles...">
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <span class="badge">Featured</span>
+            <h1>The Future of Web Development in 2026</h1>
+            <p>Explore the latest trends, from AI-driven coding to WebAssembly.</p>
+            <button class="btn-read" onclick="openModal(0)">Read Article</button>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="JavaScript">JavaScript</button>
+            <button class="filter-btn" data-filter="CSS">CSS</button>
+            <button class="filter-btn" data-filter="AI">AI</button>
+        </div>
+
+        <div class="blog-grid" id="blog-grid">
+            </div>
+    </div>
+
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <img src="" id="modal-img" alt="Blog Image">
+            <div class="modal-text">
+                <span class="badge" id="modal-category">Tech</span>
+                <h2 id="modal-title">Article Title</h2>
+                <p class="modal-date" id="modal-date">Oct 24, 2026</p>
+                <div class="modal-body" id="modal-body">
+                    </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
